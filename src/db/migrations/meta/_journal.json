@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1772710906930,
+      "tag": "0000_faithful_nova",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1772714162349,
+      "tag": "0001_bumpy_shooting_star",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1772716325234,
+      "tag": "0002_fuzzy_songbird",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1772804080883,
+      "tag": "0003_bizarre_cerise",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1772821360199,
+      "tag": "0004_mysterious_misty_knight",
+      "breakpoints": true
+    }
+  ]
+}
